@@ -1,0 +1,16 @@
+{
+  "name": "racepulse",
+  "version": "1.0.0",
+  "description": "Telegram bot for tracking Formula 1 races via OpenF1 API",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "telegraf": "^4.16.0"
+  }
+}
